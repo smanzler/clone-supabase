@@ -1,0 +1,12 @@
+{
+  "name": "clone-supabase",
+  "version": "1.0.0",
+  "scripts": {
+    "gen": "tsx scripts/generate-migrations.ts"
+  },
+  "packageManager": "pnpm@10.25.0",
+  "devDependencies": {
+    "@types/node": "^25.0.9",
+    "tsx": "^4.21.0"
+  }
+}
